@@ -1,0 +1,14 @@
+id = "senbonzakura"
+name = "Senbonzakura"
+version = "0.1.0"
+schema_version = 1
+authors = ["Ivan Goncharuk <tgoncharukivan@gmail.com>"]
+description = "Syntax highlighting and LSP support for Senbonzakura."
+repository = "https://github.com/Toshiim/zed-senbonzakura"
+
+languages = ["languages/senbonzakura"]
+
+[grammars.senbonzakura]
+repository = "https://github.com/Eclips4/senbonzakura"
+rev = "main"
+path = "tree-sitter-senbonzakura"

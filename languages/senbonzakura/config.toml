@@ -1,0 +1,4 @@
+name = "Senbonzakura"
+grammar = "senbonzakura"
+path_suffixes = ["sbz"]
+line_comments = ["# "]
